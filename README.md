@@ -1,5 +1,9 @@
 # Zen Tab Mute
 
+<p align="center">
+  <img src="icons/icon.svg" width="96" alt="Zen Tab Mute icon">
+</p>
+
 A small browser extension for Zen Browser (and Firefox 140+) that makes tabs start quiet.
 
 ## Behavior
